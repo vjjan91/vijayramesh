@@ -3,8 +3,8 @@ title: "Publications"
 site: distill::distill_website
 output:
   distill::distill_article:
-    toc: true
-    toc_float: true
+    toc: false
+    toc_float: false
 ---
 
 ```{r, include=FALSE}
@@ -12,32 +12,52 @@ knitr::opts_chunk$set(echo = FALSE)
 ```
 
 ```{css}
-/* Unlike the typical distill websites shown in the examples online, I did not want a title YAML/text in the beginning and the first thing I wanted was an image. So this function below, borrowed from a google search, gets rid of the requirement of a title & uses css to do the same. You can delete this code chunk if you want to include a title in your website */
-
 d-title {
-    display: none;
-  }
-
-/*add a custom line of code to include a bit more space at the top for the table of contents*/
-.d-contents nav h3 {
-    margin-top: 1em;
+  display: none;
 }
-
-/* remove excess margin space around figures */
-
 .figure {
-    margin-top: 0em;
-    margin-bottom: 0em;
+  margin-top: 0em;
+  margin-bottom: 0em;
+}
+/* Space between the navbar and the first heading */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
+  }
 }
 ```
 
-### Works in progress     
+```{=html}
+<script>
+  // Always open the page at the top, not at the last scroll position
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.addEventListener('load', function () {
+    if (!window.location.hash) { window.scrollTo(0, 0); }
+  });
+</script>
+```
 
-Ramesh, Vijay, Hariharan, Priyanka, Symes, Laurel. *Current stage: Analysis*. __Abundance is highly correlated with vocal activity across a community of tropical birds__.  
+### Reports and policy
 
-Sugai, Larissa, Balantic, Cathleen, Clink, Dena J, Ramesh, Vijay, Kahl, Stefan, Klinck, Holger, Wood, Connor M. *Current stage: In review*. __Acoustic indices are obsolete for biodiversity research__.  
+Ramesh, Vijay et al. __St Vincent Parrot Conservation Action Plan 2026–2035__. 2026. Prepared for the Government of St Vincent and the Grenadines.
+
+### In review and in progress
+
+Ramesh, Vijay, et al. (~60 authors). *Current stage: In review*. __A large-scale crowd-sourced annotated acoustic dataset of Indian fauna__. [Read the preprint here](https://www.biorxiv.org/content/10.64898/2026.07.20.739496v1).  
+*Media coverage*: [Indian Express](https://indianexpress.com/article/cities/mumbai/global-ai-models-struggle-with-indian-wildlife-sounds-59-volunteers-built-a-fix-10825484/).    
 
 ### Peer-reviewed publications  
+
+Lombardo, Seamus, ..., Ramesh, Vijay, et al. __Paradigms and Principles for Integrating Nature Technology Data: Challenges, Opportunities, and Next Steps in Real-World Biodiversity Monitoring__. 2026. Remote Sensing in Ecology and Conservation. [Download PDF here](2026-lombardo-et-al-rse.pdf).  
+
+Ali Khan, Faizee U, Ramesh, Vijay, Robin, VV. __Western Ghat birds exhibit a unique pattern of seasonal elevational shifts and a combination of thermal regime dependent shift strategies__. 2026. Biotropica. [Download PDF here](files/2026-faizee-et-al-biotropica.pdf).  
+
+Malerba, Martino E, ..., Ramesh, Vijay, et al. __Overcoming software bottlenecks for scalable passive acoustic monitoring: A survey-informed expert consensus__. 2026. Ecological Informatics. [Download PDF here](files/2026-malerba-et-al-ecoinfo.pdf).  
+
+Sugai, Larissa, Balantic, Cathleen, Clink, Dena J, Ramesh, Vijay, Kahl, Stefan, Klinck, Holger, Wood, Connor M. __Acoustic indices are not useful for biodiversity research__. 2026. Methods in Ecology and Evolution. [Download PDF here](files/2026-sugai-et-al-mee.pdf).  
 
 Ramesh, Vijay, Hariharan, Priyanka, Rajan Gupte, Pratik, Mohan, Ashwini V, Akshay, VA, Rajan, Amrutha, Das, Chandrasekar, Lockwood, Ian, Robin, VV, Tingley, Morgan W, DeFries, Ruth S. __Grassland Bird Species Decline With Colonial-Era Landscape Change in a Tropical Montane Ecosystem__. 2025. Global Change Biology. [Download PDF here](files/2025-ramesh et al-gcb.pdf). [Code and analysis here](https://github.com/vjjan91/nilgiris-resurvey-project).  
 
@@ -54,7 +74,7 @@ Sethi, Sarab S., Bick, Avery, Ewers, Robert M., Klinck, Holger, Ramesh, Vijay, T
 Ramesh, Vijay, Hariharan, Priyanka, Akshay, VA, Choksi, Pooja, Khanwilkar, Sarika, DeFries, Ruth S, Robin, VV. 2023. __Using passive acoustic monitoring to examine the impacts of ecological restoration on faunal biodiversity in the Western Ghats__. Biological Conservation. [Download PDF here](files/2023-ramesh et al-biolcons.pdf). [Code and analysis here](https://github.com/vjjan91/acoustics-Restoration).   
 *Media coverage*: [Nature India](https://www.nature.com/articles/d44151-023-00081-5), [Documentary](https://www.youtube.com/watch?v=Erh2S2M0xrY).  
 
-Choksi, Pooja, Kotian, Mayuri, Biniwale, Siddarth, Mourya, Pravar, Korche, Devendra, Agarwala, Meghna, Khanwilkar, Sarika, Ramesh, Vijay, DeFries, Ruth. 2023. __Listening for Change: Quantifying the Impact of Ecological Restoration on Soundscapes in a Tropical Dry Forest.__ Restoration Ecology. [Download PDF here](files/2023-choksi et al-restorecol.pdf).  
+Choksi, Pooja, Kotian, Mayuri, Biniwale, Siddarth, Mourya, Pravar, Korche, Devendra, Agarwala, Meghna, Khanwilkar, Sarika, Ramesh, Vijay, DeFries, Ruth. 2022. __Listening for Change: Quantifying the Impact of Ecological Restoration on Soundscapes in a Tropical Dry Forest.__ Restoration Ecology. [Download PDF here](files/2023-choksi et al-restorecol.pdf).  
 *Media coverage*: [Columbia Climate School](https://news.climate.columbia.edu/2023/01/26/restoring-land-for-livelihoods-can-have-ecological-benefits-study-suggests/), [DownToEarth](https://www.downtoearth.org.in/news/forests/study-offers-clues-on-ecological-gain-of-weeding-out-lantana-87113).  
 
 Ramesh, Vijay, Gupte, Pratik R., Robin, VV, Tingley, Morgan W., DeFries, Ruth S. 2022. __Using citizen science to parse climatic and landcover influences on bird occupancy within a tropical biodiversity hotspot.__ Ecography. [Download PDF here](files/2022-ramesh et al-ecography.pdf). [Code and analysis here](https://github.com/vjjan91/eBirdOccupancy).    
@@ -77,13 +97,3 @@ Ramesh, Vijay, Gopalakrishna, Trisha, Barve, Sahas, Melnick, Don J. 2017. __Fine
   
 Ramesh, Vijay, Gopalakrishna, Trisha, Barve, Sahas, Melnick, Don J. 2017. __IUCN greatly underestimates threat levels of endemic birds in the Western Ghats.__ Biological Conservation. [__Download PDF here__](files/2017-ramesh et al-biolcons.pdf).    
 *Media coverage*: [Mongabay](https://news.mongabay.com/2017/04/overestimated-range-maps-used-for-endemic-birds-in-indias-western-ghats-lead-to-underestimated-threats-study-finds/), [FactorDaily](https://archive.factordaily.com/western-ghats-birds-more-endangered-vijay-ramesh-study/), [EurekAlert](https://www.eurekalert.org/news-releases/666400), [EarthWise](https://earthwiseradio.org/2017/06/mapping-risk/), [Phys.Org](https://phys.org/news/2017-04-extinction-species-vastly-underestimated.html), [The Hindu](https://www.thehindu.com/sci-tech/energy-and-environment/a-shrinking-home-for-endemic-birds/article18230258.ece), [Columbia NewsRoom](https://news.columbia.edu/news/extinction-risk-many-species-vastly-underestimated-study-suggests), [HindustanTimes](https://www.hindustantimes.com/mumbai-news/rare-birds-in-maharashtra-s-western-ghats-under-greater-threat-than-thought-study/story-IAA8nWdWB79SiIuKB5JePL.html), [Indian Express](https://indianexpress.com/article/explained/18-birds-of-the-ghats-an-argument-over-the-extent-of-threat-they-face-4637923/), [Bangalore Mirror](https://bangaloremirror.indiatimes.com/bangalore/others/hills-may-soon-be-featherless/articleshow/58483065.cms), [El Pais](https://elpais.com/elpais/2017/06/09/ciencia/1497000881_503164.html#?ref=rss&format=simple&link=link), [Times of India](https://timesofindia.indiatimes.com/city/kochi/international-union-for-conservation-of-nature-wrong-on-endemic-birds-study/articleshow/59295685.cms).  
-
-### Popular science publications      
-
-Hari Haran, Priyanka and Ramesh, Vijay. [__Remembering the Magic of Natural History Museums - and Why We Need Them__](https://science.thewire.in/environment/india-natural-history-museums-digitisation-research/). 2020. The Wire.    
-
-Ramesh, Vijay, Rajan Gupte, Pratik, Mary Paul, Mridula. [__Analysing India's Environmental Governance__](https://www.sanctuarynaturefoundation.org/article/analysing-india%27s-environmental-governance). 2020. Sanctuary Asia. [Code and analysis here](https://github.com/vjjan91/Environmental-Clearances).  
-
-Hari Haran, Priyanka and Ramesh, Vijay. [__Listen closely: Using bioacoustics in wildlife conservation__](https://india.mongabay.com/2020/07/listen-closely-using-bioacoustics-in-wildlife-conservation/). 2020. Mongabay India.  
-
-Melnick, Don J and Ramesh, Vijay. [__When it comes to the IUCN Red List, accuracy is the order of the day (commentary)__](https://news.mongabay.com/2017/05/accuracy-is-the-order-of-the-day-commentary/). 2017. Mongabay.    

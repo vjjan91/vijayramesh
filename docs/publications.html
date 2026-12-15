@@ -20,8 +20,9 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -91,6 +92,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <title>Vijay Ramesh: Publications</title>
 
 
+  <link rel="icon" type="image/png" href="figs/favicon.png"/>
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
@@ -107,7 +109,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","site","output"]}},"value":[{"type":"character","attributes":{},"value":["Publications"]},{"type":"character","attributes":{},"value":["distill::distill_website"]},{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["distill::distill_article"]}},"value":[{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["toc","toc_float"]}},"value":[{"type":"logical","attributes":{},"value":[true]},{"type":"logical","attributes":{},"value":[true]}]}]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","site","output"]}},"value":[{"type":"character","attributes":{},"value":["Publications"]},{"type":"character","attributes":{},"value":["distill::distill_website"]},{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["distill::distill_article"]}},"value":[{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["toc","toc_float"]}},"value":[{"type":"logical","attributes":{},"value":[false]},{"type":"logical","attributes":{},"value":[false]}]}]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -455,8 +457,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
 
   <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-  <link href="site_libs/font-awesome-6.4.0/css/all.min.css" rel="stylesheet"/>
-  <link href="site_libs/font-awesome-6.4.0/css/v4-shims.min.css" rel="stylesheet"/>
+  <link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"/>
+  <link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"/>
   <script src="site_libs/headroom-0.9.4/headroom.min.js"></script>
   <!--/radix_placeholder_navigation_in_header-->
   <!--radix_placeholder_distill-->
@@ -1930,7 +1932,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   /* to do: change monspace font, body font, look at Desiree blog and tidymodels at the same time */
 
   /* Header font */
-  @import url('https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,300;1,300&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap');
 
   /* Mono font */
   @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
@@ -1961,9 +1963,9 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     --aside-color:     rgba(0, 0, 0, 0.6);
     --fig-cap-color:   rgba(0, 0, 0, 0.6);
     /*-- Specify custom fonts ~~~ must be imported above   --*/
-    --heading-font:    "Petrona", sans-serif;
-    --mono-font:       "Source Code Pro"; monospace;
-    --body-font:       "Red Hat Text"; sans-serif;
+    --heading-font:    "Red Hat Display", sans-serif;
+    --mono-font:       "Source Code Pro", monospace;
+    --body-font:       "Red Hat Text", sans-serif;
     --navbar-font:     "Red Hat Text", sans-serif;
   }
 
@@ -2008,7 +2010,241 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   }
 
   /*-- Additional custom styles --*/
-  /* Add any additional CSS rules below                      */</style>
+  /* Add any additional CSS rules below                      */
+
+  /* ---- Cards on the About page ---- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+  }
+  .card {
+    border: 1px solid rgba(15, 46, 61, 0.15);
+    border-top: 4px solid #0F2E3D;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    background: #fafbfc;
+  }
+  .card h4 {
+    margin-top: 0.2rem;
+    color: #0F2E3D;
+  }
+  .card ul {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+  }
+
+  /* ---- "At a glance" numbers ---- */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+  }
+  .stat {
+    text-align: center;
+    padding: 0.6rem;
+  }
+  body d-article .stat p,
+  body d-article .tool-row p {
+    margin: 0;
+  }
+  .stat-num {
+    display: block;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    color: #0F2E3D;
+    line-height: 1.1;
+  }
+  .stat-label {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+    color: rgba(0, 0, 0, 0.65);
+  }
+
+  /* ---- Project entries ---- */
+  .project {
+    border-left: 4px solid #0F2E3D;
+    padding: 0.2rem 0 0.2rem 1rem;
+    margin: 1.2rem 0 1.6rem;
+  }
+  .project h3 {
+    margin-top: 0.2rem;
+  }
+  .project-meta {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 0.4rem;
+  }
+
+  /* ---- Images ---- */
+  .project-img {
+    max-width: 100%;
+    border-radius: 6px;
+    margin: 0.4rem 0 0.6rem;
+  }
+  .card img {
+    max-width: 100%;
+    border-radius: 4px;
+  }
+
+  /* ---- Headings: modern sans-serif across the site ----
+     "body d-article ..." selectors are used so these rules win over
+     distill's own heading styles, which load later. */
+  h1, h2, h3, h4 {
+    font-family: "Red Hat Display", sans-serif;
+  }
+  body d-article h2 {
+    font-weight: 700;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: #0F2E3D;
+    border-bottom: none;
+    margin: 0.5rem 0 1.5rem;
+  }
+  /* Section labels such as "What I do", "At a glance", "Tools I use" */
+  body d-article h3 {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0F2E3D;
+    margin-top: 2.6rem;
+    margin-bottom: 1rem;
+  }
+  /* Card headings */
+  body d-article .card h4 {
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.3;
+    color: #0F2E3D;
+    margin: 0.2rem 0 0.8rem;
+  }
+  /* Project titles keep normal case */
+  body d-article .project h3 {
+    font-size: 1.35rem;
+    letter-spacing: normal;
+    text-transform: none;
+    margin-top: 0.2rem;
+    margin-bottom: 0.4rem;
+  }
+
+  /* ---- Welcome: photo on the left, text on the right ---- */
+  body d-article .intro {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+  body d-article img.intro-photo {
+    flex: 0 0 220px;
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+    margin: 0;
+    object-fit: cover;
+  }
+  body d-article .intro-text {
+    flex: 1;
+    min-width: 0;
+  }
+  body d-article .intro-text p {
+    margin-top: 0;
+    font-size: 1.08rem;
+    line-height: 1.7;
+  }
+  @media (max-width: 640px) {
+    body d-article .intro { flex-direction: column; }
+    body d-article img.intro-photo { width: 180px; flex-basis: auto; }
+  }
+
+  /* ---- Tools as tags ---- */
+  .tool-row {
+    margin: 0.4rem 0 0.8rem;
+  }
+  .tool-label {
+    display: block;
+    font-family: "Red Hat Display", sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #0F2E3D;
+    margin-bottom: 0.3rem;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.95rem;
+    padding: 0.15rem 0.6rem;
+    margin: 0 0.3rem 0.35rem 0;
+    border: 1px solid rgba(15, 46, 61, 0.25);
+    border-radius: 999px;
+    background: #f3f6f8;
+  }
+
+  @media (max-width: 640px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ---- Layout fixes for distill ----
+     Distill gives <section> elements 60px margins (cards become sections),
+     and keeps everything in a narrow text column. These rules remove the
+     extra margins and let the intro, cards and numbers use the wider page width. */
+  body d-article section.card {
+    margin: 0;
+  }
+  body d-article .intro,
+  body d-article .cards,
+  body d-article .stats {
+    grid-column: page;
+  }
+  body d-article .card li {
+    margin-bottom: 0.4rem;
+    line-height: 1.55;
+  }
+  body d-article section.project {
+    margin: 1.2rem 0 1.6rem;
+  }
+
+  /* ---- Logos and video thumbnails on the Projects page ---- */
+  body d-article img.project-logo {
+    max-width: 260px;
+    max-height: 120px;
+    width: auto !important;
+    object-fit: contain;
+  }
+  body d-article img.video-thumb {
+    max-width: 480px;
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  /* BirdNET image and Imperial logo side by side */
+  body d-article .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin: 0.4rem 0 0.8rem;
+  }
+  body d-article .logo-row img {
+    max-height: 110px;
+    width: auto !important;
+    max-width: 45%;
+    object-fit: contain;
+  }
+  @media (max-width: 640px) {
+    /* On phones, let each logo use the full width (they wrap onto separate lines) */
+    body d-article .logo-row img {
+      max-width: 100%;
+      max-height: 60px;
+    }
+  }</style>
   <style type="text/css">
   /* base style */
 
@@ -2164,7 +2400,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
   <link href="site_libs/tippy-6.2.7/tippy-light-border.css" rel="stylesheet" />
@@ -2195,16 +2431,18 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <a href="index.html" class="title">Vijay Ramesh</a>
 </div>
 <div class="nav-right">
-<a href="index.html">Home</a>
-<a href="research.html">Research</a>
-<a href="people.html">People</a>
-<a href="news.html">News</a>
+<a href="index.html">About</a>
+<a href="projects.html">Projects</a>
 <a href="publications.html">Publications</a>
+<a href="talks.html">Writing &amp; Talks</a>
+<a href="https://www.linkedin.com/in/vijay-ramesh-b1995444/">
+<i class="fab fa-linkedin" aria-hidden="true"></i>
+</a>
+<a href="https://github.com/vjjan91">
+<i class="fab fa-github" aria-hidden="true"></i>
+</a>
 <a href="https://scholar.google.com/citations?user=wDZCMlMAAAAJ">
 <i class="fa ai ai-google-scholar fa-lg" aria-hidden="true"></i>
-</a>
-<a href="https://github.com/vjjan91/vijayramesh">
-<i class="fab fa-github" aria-hidden="true"></i>
 </a>
 <a href="javascript:void(0);" class="nav-toggle">&#9776;</a>
 </div>
@@ -2224,41 +2462,43 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
 <div class="d-article">
-<div class="d-contents d-contents-float">
-<nav class="l-text toc figcaption" id="TOC">
-<h3>Contents</h3>
-<ul>
-<li><a href="#works-in-progress" id="toc-works-in-progress">Works in progress</a></li>
-<li><a href="#peer-reviewed-publications" id="toc-peer-reviewed-publications">Peer-reviewed publications</a></li>
-<li><a href="#popular-science-publications" id="toc-popular-science-publications">Popular science publications</a></li>
-</ul>
-</nav>
-</div>
 <div class="layout-chunk" data-layout="l-body">
 <style type="text/css">
-/* Unlike the typical distill websites shown in the examples online, I did not want a title YAML/text in the beginning and the first thing I wanted was an image. So this function below, borrowed from a google search, gets rid of the requirement of a title & uses css to do the same. You can delete this code chunk if you want to include a title in your website */
-
 d-title {
-    display: none;
-  }
-
-/*add a custom line of code to include a bit more space at the top for the table of contents*/
-.d-contents nav h3 {
-    margin-top: 1em;
+  display: none;
 }
-
-/* remove excess margin space around figures */
-
 .figure {
-    margin-top: 0em;
-    margin-bottom: 0em;
+  margin-top: 0em;
+  margin-bottom: 0em;
+}
+/* Space between the navbar and the first heading */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
+  }
 }
 </style>
 </div>
-<h3 id="works-in-progress">Works in progress</h3>
-<p>Ramesh, Vijay, Hariharan, Priyanka, Symes, Laurel. <em>Current stage: Analysis</em>. <strong>Abundance is highly correlated with vocal activity across a community of tropical birds</strong>.</p>
-<p>Sugai, Larissa, Balantic, Cathleen, Clink, Dena J, Ramesh, Vijay, Kahl, Stefan, Klinck, Holger, Wood, Connor M. <em>Current stage: In review</em>. <strong>Acoustic indices are obsolete for biodiversity research</strong>.</p>
+<script>
+  // Always open the page at the top, not at the last scroll position
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.addEventListener('load', function () {
+    if (!window.location.hash) { window.scrollTo(0, 0); }
+  });
+</script>
+<h3 id="reports-and-policy">Reports and policy</h3>
+<p>Ramesh, Vijay et al. <strong>St Vincent Parrot Conservation Action Plan 2026–2035</strong>. 2026. Prepared for the Government of St Vincent and the Grenadines.</p>
+<h3 id="in-review-and-in-progress">In review and in progress</h3>
+<p>Ramesh, Vijay, et al. (~60 authors). <em>Current stage: In review</em>. <strong>A large-scale crowd-sourced annotated acoustic dataset of Indian fauna</strong>. <a href="https://www.biorxiv.org/content/10.64898/2026.07.20.739496v1">Read the preprint here</a>.<br />
+<em>Media coverage</em>: <a href="https://indianexpress.com/article/cities/mumbai/global-ai-models-struggle-with-indian-wildlife-sounds-59-volunteers-built-a-fix-10825484/">Indian Express</a>.</p>
 <h3 id="peer-reviewed-publications">Peer-reviewed publications</h3>
+<p>Lombardo, Seamus, …, Ramesh, Vijay, et al. <strong>Paradigms and Principles for Integrating Nature Technology Data: Challenges, Opportunities, and Next Steps in Real-World Biodiversity Monitoring</strong>. 2026. Remote Sensing in Ecology and Conservation. <a href="2026-lombardo-et-al-rse.pdf">Download PDF here</a>.</p>
+<p>Ali Khan, Faizee U, Ramesh, Vijay, Robin, VV. <strong>Western Ghat birds exhibit a unique pattern of seasonal elevational shifts and a combination of thermal regime dependent shift strategies</strong>. 2026. Biotropica. <a href="files/2026-faizee-et-al-biotropica.pdf">Download PDF here</a>.</p>
+<p>Malerba, Martino E, …, Ramesh, Vijay, et al. <strong>Overcoming software bottlenecks for scalable passive acoustic monitoring: A survey-informed expert consensus</strong>. 2026. Ecological Informatics. <a href="files/2026-malerba-et-al-ecoinfo.pdf">Download PDF here</a>.</p>
+<p>Sugai, Larissa, Balantic, Cathleen, Clink, Dena J, Ramesh, Vijay, Kahl, Stefan, Klinck, Holger, Wood, Connor M. <strong>Acoustic indices are not useful for biodiversity research</strong>. 2026. Methods in Ecology and Evolution. <a href="files/2026-sugai-et-al-mee.pdf">Download PDF here</a>.</p>
 <p>Ramesh, Vijay, Hariharan, Priyanka, Rajan Gupte, Pratik, Mohan, Ashwini V, Akshay, VA, Rajan, Amrutha, Das, Chandrasekar, Lockwood, Ian, Robin, VV, Tingley, Morgan W, DeFries, Ruth S. <strong>Grassland Bird Species Decline With Colonial-Era Landscape Change in a Tropical Montane Ecosystem</strong>. 2025. Global Change Biology. <a href="files/2025-ramesh%20et%20al-gcb.pdf">Download PDF here</a>. <a href="https://github.com/vjjan91/nilgiris-resurvey-project">Code and analysis here</a>.</p>
 <p>Ramesh, Vijay, Sundar, Pavithra, Srivathsa, Meghana, Symes, Laurel. <strong>Why is the early bird early? An evaluation of hypotheses for avian dawn-biased vocal activity</strong>. 2025. Philosophical Transactions of the Royal Society. <a href="files/2025-ramesh%20et%20al-roySoc.pdf">Download PDF here</a>. <a href="https://github.com/vjjan91/diurnal-Acoustics">Code and analysis here</a>.<br />
 <em>Media coverage</em>: <a href="https://www.npr.org/2025/06/20/nx-s1-5436078/why-birds-sing-dawn-chorus-research-study">NPR</a>, <a href="https://news.cornell.edu/stories/2025/06/study-reveals-why-early-bird-sings-early">Cornell Chronicle</a>, <a href="https://timesofindia.indiatimes.com/city/pune/birds-sing-at-sunrise-to-defend-their-territory-and-communicate-about-food-study/articleshow/121837767.cms">Times of India</a>.</p>
@@ -2268,7 +2508,7 @@ d-title {
 <p>Sethi, Sarab S., Bick, Avery, Ewers, Robert M., Klinck, Holger, Ramesh, Vijay, Tuanmu, Mao-Ning, Coomes, David A. 2023. <strong>Is there an accurate and generalisable way to use soundscapes to monitor biodiversity?</strong> Nature Ecology and Evolution. <a href="files/2023-sethi%20et%20al-natecoevo.pdf">Download PDF here</a>.</p>
 <p>Ramesh, Vijay, Hariharan, Priyanka, Akshay, VA, Choksi, Pooja, Khanwilkar, Sarika, DeFries, Ruth S, Robin, VV. 2023. <strong>Using passive acoustic monitoring to examine the impacts of ecological restoration on faunal biodiversity in the Western Ghats</strong>. Biological Conservation. <a href="files/2023-ramesh%20et%20al-biolcons.pdf">Download PDF here</a>. <a href="https://github.com/vjjan91/acoustics-Restoration">Code and analysis here</a>.<br />
 <em>Media coverage</em>: <a href="https://www.nature.com/articles/d44151-023-00081-5">Nature India</a>, <a href="https://www.youtube.com/watch?v=Erh2S2M0xrY">Documentary</a>.</p>
-<p>Choksi, Pooja, Kotian, Mayuri, Biniwale, Siddarth, Mourya, Pravar, Korche, Devendra, Agarwala, Meghna, Khanwilkar, Sarika, Ramesh, Vijay, DeFries, Ruth. 2023. <strong>Listening for Change: Quantifying the Impact of Ecological Restoration on Soundscapes in a Tropical Dry Forest.</strong> Restoration Ecology. <a href="files/2023-choksi%20et%20al-restorecol.pdf">Download PDF here</a>.<br />
+<p>Choksi, Pooja, Kotian, Mayuri, Biniwale, Siddarth, Mourya, Pravar, Korche, Devendra, Agarwala, Meghna, Khanwilkar, Sarika, Ramesh, Vijay, DeFries, Ruth. 2022. <strong>Listening for Change: Quantifying the Impact of Ecological Restoration on Soundscapes in a Tropical Dry Forest.</strong> Restoration Ecology. <a href="files/2023-choksi%20et%20al-restorecol.pdf">Download PDF here</a>.<br />
 <em>Media coverage</em>: <a href="https://news.climate.columbia.edu/2023/01/26/restoring-land-for-livelihoods-can-have-ecological-benefits-study-suggests/">Columbia Climate School</a>, <a href="https://www.downtoearth.org.in/news/forests/study-offers-clues-on-ecological-gain-of-weeding-out-lantana-87113">DownToEarth</a>.</p>
 <p>Ramesh, Vijay, Gupte, Pratik R., Robin, VV, Tingley, Morgan W., DeFries, Ruth S. 2022. <strong>Using citizen science to parse climatic and landcover influences on bird occupancy within a tropical biodiversity hotspot.</strong> Ecography. <a href="files/2022-ramesh%20et%20al-ecography.pdf">Download PDF here</a>. <a href="https://github.com/vjjan91/eBirdOccupancy">Code and analysis here</a>.<br />
 <em>Media coverage</em>: <a href="https://www.deccanherald.com/science/how-birders-help-conservation-1151552.html">Deccan Herald</a>.</p>
@@ -2283,11 +2523,6 @@ d-title {
 <p>Ramesh, Vijay, Gopalakrishna, Trisha, Barve, Sahas, Melnick, Don J. 2017. <strong>Finer spatial resolution improves accuracy of species distribution models in heterogeneous landscapes - A response to Praveen J</strong>. Biological Conservation. <a href="files/2017-ramesh%20et%20al-response-biolcons.pdf"><strong>Download PDF here</strong></a>.</p>
 <p>Ramesh, Vijay, Gopalakrishna, Trisha, Barve, Sahas, Melnick, Don J. 2017. <strong>IUCN greatly underestimates threat levels of endemic birds in the Western Ghats.</strong> Biological Conservation. <a href="files/2017-ramesh%20et%20al-biolcons.pdf"><strong>Download PDF here</strong></a>.<br />
 <em>Media coverage</em>: <a href="https://news.mongabay.com/2017/04/overestimated-range-maps-used-for-endemic-birds-in-indias-western-ghats-lead-to-underestimated-threats-study-finds/">Mongabay</a>, <a href="https://archive.factordaily.com/western-ghats-birds-more-endangered-vijay-ramesh-study/">FactorDaily</a>, <a href="https://www.eurekalert.org/news-releases/666400">EurekAlert</a>, <a href="https://earthwiseradio.org/2017/06/mapping-risk/">EarthWise</a>, <a href="https://phys.org/news/2017-04-extinction-species-vastly-underestimated.html">Phys.Org</a>, <a href="https://www.thehindu.com/sci-tech/energy-and-environment/a-shrinking-home-for-endemic-birds/article18230258.ece">The Hindu</a>, <a href="https://news.columbia.edu/news/extinction-risk-many-species-vastly-underestimated-study-suggests">Columbia NewsRoom</a>, <a href="https://www.hindustantimes.com/mumbai-news/rare-birds-in-maharashtra-s-western-ghats-under-greater-threat-than-thought-study/story-IAA8nWdWB79SiIuKB5JePL.html">HindustanTimes</a>, <a href="https://indianexpress.com/article/explained/18-birds-of-the-ghats-an-argument-over-the-extent-of-threat-they-face-4637923/">Indian Express</a>, <a href="https://bangaloremirror.indiatimes.com/bangalore/others/hills-may-soon-be-featherless/articleshow/58483065.cms">Bangalore Mirror</a>, <a href="https://elpais.com/elpais/2017/06/09/ciencia/1497000881_503164.html#?ref=rss&amp;format=simple&amp;link=link">El Pais</a>, <a href="https://timesofindia.indiatimes.com/city/kochi/international-union-for-conservation-of-nature-wrong-on-endemic-birds-study/articleshow/59295685.cms">Times of India</a>.</p>
-<h3 id="popular-science-publications">Popular science publications</h3>
-<p>Hari Haran, Priyanka and Ramesh, Vijay. <a href="https://science.thewire.in/environment/india-natural-history-museums-digitisation-research/"><strong>Remembering the Magic of Natural History Museums - and Why We Need Them</strong></a>. 2020. The Wire.</p>
-<p>Ramesh, Vijay, Rajan Gupte, Pratik, Mary Paul, Mridula. <a href="https://www.sanctuarynaturefoundation.org/article/analysing-india%27s-environmental-governance"><strong>Analysing India’s Environmental Governance</strong></a>. 2020. Sanctuary Asia. <a href="https://github.com/vjjan91/Environmental-Clearances">Code and analysis here</a>.</p>
-<p>Hari Haran, Priyanka and Ramesh, Vijay. <a href="https://india.mongabay.com/2020/07/listen-closely-using-bioacoustics-in-wildlife-conservation/"><strong>Listen closely: Using bioacoustics in wildlife conservation</strong></a>. 2020. Mongabay India.</p>
-<p>Melnick, Don J and Ramesh, Vijay. <a href="https://news.mongabay.com/2017/05/accuracy-is-the-order-of-the-day-commentary/"><strong>When it comes to the IUCN Red List, accuracy is the order of the day (commentary)</strong></a>. 2017. Mongabay.</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <!--/radix_placeholder_article_footer-->
@@ -2305,7 +2540,7 @@ d-title {
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
 <p>
-  This website was made with <u><a href="https://rstudio.github.io/distill/">distill by RStudio</a></u>.
+  © 2026 Vijay Ramesh · Built with <a href="https://rstudio.github.io/distill/">distill</a>
 </p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->

@@ -1,41 +1,37 @@
 name: "vijayramesh"
-title: "Vijay Ramesh" # this will appear in the top left corner of your header
+title: "Vijay Ramesh" # appears in the top left corner of the header
 description: |
-  My personal website
+  Vijay Ramesh leads multi-partner conservation and restoration programmes and builds
+  the data systems behind them: monitoring design, data pipelines, statistical
+  modelling and machine learning for biodiversity. Based in London; working in India,
+  the Caribbean, the US and the UK.
 base_url: https://vijayramesh.com/
-output_dir: "docs" # where the .html files that are created following site rendering are stored & later used by GitHub for publishing
+output_dir: "docs" # rendered .html files go here; GitHub Pages publishes from /docs
 theme: theme.css
+favicon: figs/favicon.png # optional: add a small square image with this name to figs/, or delete this line
 navbar:
   right:
-    - text: "Home"
+    - text: "About"
       href: index.html
-    - text: "Research"
-      href: research.html
-    - text: "People"
-      href: people.html
-    - text: "News"
-      href: news.html
+    - text: "Projects"
+      href: projects.html
     - text: "Publications"
       href: publications.html
+    - text: "Writing & Talks"
+      href: talks.html
+    - icon: fab fa-linkedin
+      href: https://www.linkedin.com/in/vijay-ramesh-b1995444/
+    - icon: fab fa-github
+      href: https://github.com/vjjan91
     - icon: ai ai-google-scholar fa-lg
       href: https://scholar.google.com/citations?user=wDZCMlMAAAAJ
-    - icon: fab fa-github
-      href: https://github.com/vjjan91/vijayramesh
-  search: false # to remove the search box
+  search: false
 
 output:
   distill::distill_article:
-    toc: true
-    toc_float: true
+    toc: false
+    toc_float: false
 
-collections:
-  posts:
-      categories: false
-      categories_metadata: false
-      authors_metadata: false
-      citations: false
-
-# Below content from Allison Horst's git repo
-
-# To remove table of contents on each page, set toc: and toc_float: lines to false
-# To add or remove pages, create .Rmd (in root), add information (in the navbar) for the .html that is created from it, then build.
+# News, People and Research pages have been retired.
+# Delete news.Rmd, people.Rmd and research.Rmd (and their .html files in docs/),
+# and the _posts/ folder, before rebuilding.

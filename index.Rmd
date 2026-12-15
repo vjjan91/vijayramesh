@@ -1,6 +1,10 @@
 ---
-title: "Personal Website"
+title: "Vijay Ramesh"
+description: |
+  Conservation programme leader and data scientist. Multi-partner restoration and biodiversity
+  monitoring programmes in India and internationally.
 site: distill::distill_website
+preview: figs/headshot.jpg # image used when the site is shared on LinkedIn and elsewhere
 output:
   distill::distill_article:
     toc: false
@@ -9,29 +13,141 @@ output:
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = FALSE)
-
-# Learn more about creating websites with Distill at:
-# https://rstudio.github.io/distill/website.html
-
-# Learn more about publishing to GitHub Pages at:
-# https://rstudio.github.io/distill/publish_website.html#github-pages
 ```
 
 ```{css}
-/* Unlike the typical distill websites shown in the examples online, I did not want a title YAML/text in the beginning and the first thing I wanted was an image. So this function below, borrowed from a google search, gets rid of the requirement of a title & uses css to do the same. You can delete this code chunk if you want to include a title in your website */
-
+/* Hide the default distill title block so the page opens with the introduction */
 d-title {
-    display: none;
+  display: none;
+}
+/* About page only: use the wider page width for everything, so headings
+   and content share the same left edge */
+d-article > * {
+  grid-column: page !important;
+}
+/* Leave room below the fixed navigation bar (the hidden title block
+   normally provides this space) */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
   }
+}
 ```
 
 ```{r, layout="l-screen"}
-
-knitr::include_graphics("figs/background.png")
+# Banner: optional. Add a wide landscape photo (about 2400 x 800 px) as figs/banner.jpg
+# and it will appear here; with no file, the page simply starts with the introduction.
+if (file.exists("figs/banner.jpg")) knitr::include_graphics("figs/banner.jpg")
 ```
 
-## Welcome!  
+:::: {.intro}
 
-I am a postdoctoral research fellow at the [K. Lisa Yang Center for Conservation Bioacoustics, Cornell Lab of Ornithology](https://www.birds.cornell.edu/ccb/). My research is focused on understanding how the environment shapes the ecology and behavior of tropical montane birds. I use an interdisciplinary and collaborative approach that borrows from conservation bioacoustics, citizen science, and historical ecology.  
+<img class="intro-photo" src="figs/headshot.jpg" alt="Vijay Ramesh">
 
-**email**: vr292\@cornell.edu   
+::: {.intro-text}
+I lead multi-partner conservation programmes and build the data systems behind them. Over 12+ years, I have designed and delivered biodiversity monitoring and restoration evaluation programmes in India and internationally, working across academic, NGO, government and private sectors.
+
+I bring together partners, budgets and teams to get programmes delivered, and I build the monitoring frameworks, data pipelines and statistical and machine-learning models that show whether they are working.
+
+**Currently:** Schmidt AI in Science Postdoctoral Fellow at Imperial College London, and consultant and technical adviser to NGOs and governmental agencies. Previously a Rose Postdoctoral Fellow at the Cornell Lab of Ornithology.
+:::
+
+::::
+
+### What I do
+
+:::: {.cards}
+
+::: {.card}
+#### Programme delivery & partnerships
+- Lead multi-partner programmes from design and budgeting through to delivery and reporting
+- Helped design the Cornell Lab's $6.6 million budget for Amazon.ia, a 27-partner initiative
+- Negotiate partner agreements and salaried contracts; hire and manage staff, including remotely across countries
+:::
+
+::: {.card}
+#### Data science & monitoring systems
+- Design multi-site monitoring frameworks and reproducible, end-to-end data pipelines
+- Manage and analyse large datasets (>50,000 hours of field audio)
+- Statistical modelling, machine learning for audio, and remote sensing (R, Python, Google Earth Engine, GIS)
+:::
+
+::: {.card}
+#### Communities & stakeholders
+- Work with NGOs, state forest departments, national governments, funders, farmers and Indigenous communities
+- Designed training programmes for 30 government forest staff and 40 smallholder farmers
+- Fluent in English, Hindi, Kannada and Tamil
+:::
+
+::::
+
+### At a glance
+
+:::: {.stats}
+::: {.stat}
+[12+]{.stat-num}
+[years delivering conservation programmes]{.stat-label}
+:::
+::: {.stat}
+[25+]{.stat-num}
+[restoration sites monitored for 3 years, on schedule]{.stat-label}
+:::
+::: {.stat}
+[$6.6M]{.stat-num}
+[programme budget co-designed]{.stat-label}
+:::
+::: {.stat}
+[500+]{.stat-num}
+[members in the network I co-founded]{.stat-label}
+:::
+::: {.stat}
+[50,000+]{.stat-num}
+[hours of field audio managed]{.stat-label}
+:::
+::: {.stat}
+[19]{.stat-num}
+[peer-reviewed publications]{.stat-label}
+:::
+::::
+
+### Skills & tools
+
+:::: {.tools}
+::: {.tool-row}
+[Data science & modelling]{.tool-label}
+[R]{.tag} [Python]{.tag} [Hierarchical models (linear & non-linear)]{.tag} [Occupancy modelling]{.tag} [Distance sampling]{.tag} [Machine learning]{.tag} [Transfer learning]{.tag} [Deep learning for bioacoustics]{.tag}
+:::
+::: {.tool-row}
+[Spatial & remote sensing]{.tool-label}
+[Google Earth Engine]{.tag} [Supervised & unsupervised image classification]{.tag} [ArcGIS Pro]{.tag} [QGIS]{.tag}
+:::
+::: {.tool-row}
+[Data management & reproducibility]{.tool-label}
+[GitHub (version control)]{.tag} [Reproducible data pipelines]{.tag} [R Markdown]{.tag} [Large datasets]{.tag} [HTML & CSS]{.tag}
+:::
+::: {.tool-row}
+[Field monitoring]{.tool-label}
+[Acoustic recorders]{.tag} [Camera trapping]{.tag} [Point counts]{.tag} [Line transects]{.tag} [Mist-netting]{.tag} [GPS & data loggers]{.tag}
+:::
+::: {.tool-row}
+[Programme & project management]{.tool-label}
+[Budgets & funder reporting]{.tag} [Partner agreements & contracts]{.tag} [Hiring & managing staff]{.tag} [Microsoft Office]{.tag} [Google Workspace]{.tag} [Slack]{.tag} [Trello]{.tag} [Monday.com]{.tag}
+:::
+::: {.tool-row}
+[Communication & engagement]{.tool-label}
+[30+ talks & webinars]{.tag} [Capacity-building workshops]{.tag} [Stakeholder engagement]{.tag} [Popular science writing]{.tag} [Inkscape (graphics)]{.tag}
+:::
+::: {.tool-row}
+[Languages]{.tool-label}
+[English]{.tag} [Hindi]{.tag} [Kannada]{.tag} [Tamil]{.tag} [Spanish (basic)]{.tag}
+:::
+::::
+
+### Get in touch
+
+I'm interested in roles leading restoration, nature-based solutions and biodiversity programmes, and technical lead or data science roles in conservation and sustainability.
+
+[LinkedIn](https://www.linkedin.com/in/vijay-ramesh-b1995444/) · [GitHub](https://github.com/vjjan91)

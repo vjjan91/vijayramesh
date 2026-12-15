@@ -1,0 +1,160 @@
+---
+title: "Writing & Talks"
+description: |
+  Popular science writing, talks, webinars and media coverage.
+site: distill::distill_website
+output:
+  distill::distill_article:
+    toc: false
+    toc_float: false
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+
+# Builds a featured-talk card. Paste the YouTube video ID (the part after
+# "watch?v=" in the link) into `id`. While `id` is empty, the card shows
+# without a thumbnail, so the site still builds.
+video_card <- function(title, meta, id = "", start = 0) {
+  thumb <- if (nzchar(id)) {
+    url <- paste0("https://www.youtube.com/watch?v=", id,
+                  if (start > 0) paste0("&t=", start, "s") else "")
+    sprintf('<a href="%s"><img src="https://img.youtube.com/vi/%s/hqdefault.jpg" alt="%s"></a>',
+            url, id, title)
+  } else ""
+  cat(sprintf('<div class="card">\n<h4>%s</h4>\n<p><em>%s</em></p>\n%s\n</div>\n', title, meta, thumb))
+}
+```
+
+```{css}
+d-title {
+  display: none;
+}
+/* Space between the navbar and the first heading */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
+  }
+}
+```
+
+```{=html}
+<script>
+  // Always open the page at the top, not at the last scroll position
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.addEventListener('load', function () {
+    if (!window.location.hash) { window.scrollTo(0, 0); }
+  });
+</script>
+```
+
+I write about conservation for a general audience, and I regularly speak to practitioners, government officials, funders, researchers and the public about restoration, biodiversity monitoring and technology for conservation. I have given more than 30 talks, webinars and interviews.
+
+## Popular writing
+
+- Hari Haran, Priyanka and Ramesh, Vijay. [Remembering the magic of natural history museums, and why we need them](https://science.thewire.in/environment/india-natural-history-museums-digitisation-research/). *The Wire*, 2020.
+- Ramesh, Vijay, Rajan Gupte, Pratik and Mary Paul, Mridula. [Analysing India's environmental governance](https://www.sanctuarynaturefoundation.org/article/analysing-india%27s-environmental-governance). *Sanctuary Asia*, 2020. [Code and analysis](https://github.com/vjjan91/Environmental-Clearances).
+- Hari Haran, Priyanka and Ramesh, Vijay. [Listen closely: using bioacoustics in wildlife conservation](https://india.mongabay.com/2020/07/listen-closely-using-bioacoustics-in-wildlife-conservation/). *Mongabay India*, 2020.
+- Melnick, Don J and Ramesh, Vijay. [When it comes to the IUCN Red List, accuracy is the order of the day](https://news.mongabay.com/2017/05/accuracy-is-the-order-of-the-day-commentary/). *Mongabay*, 2017.
+
+## Featured talks
+
+```{r, results='asis', layout='l-page'}
+# Paste the YouTube video IDs between the quotes.
+# The cards are wrapped in one <div class="cards"> here (not a ::: block),
+# so they sit side by side in three columns.
+cat('<div class="cards">\n')
+video_card("Introduction to bird sound recording",
+           "Bird Count India · webinar · 2026",
+           id = "t9Rcdibon7Y")
+video_card("Plenary talk",
+           "Emerging Bioacousticians' Days (JJBA), Besançon, France · 2026",
+           id = "GNqkvpTnddA", start = 45)
+video_card("Monitoring restoration with sound",
+           "Ecological Restoration Alliance, India · webinar · 2024",
+           id = "abmBA6n3_r4")
+cat('</div>\n')
+```
+
+## Talks, panels and events
+
+**2026**
+
+- [Plenary](https://www.youtube.com/watch?v=GNqkvpTnddA&t=45s), Emerging Bioacousticians' Days (JJBA), Besançon, France
+- Invited talks: Natural History Museum, London; BioacousTalks (virtual); CitSci India National Conference on Citizen Science (virtual)
+- Panellist on passive acoustic monitoring strategies, Yale School of the Environment
+- Panellist, Field Notes Conference, Museum of Art and Photography, Bengaluru
+- [Webinar: Introduction to bird sound recording](https://www.youtube.com/watch?v=t9Rcdibon7Y), Bird Count India
+- Lecture on reproducible scientific data analysis, Cornell University
+- Careers in ecology talk, Good Earth School, Chennai
+
+**2025**
+
+- Webinar on the St Vincent Amazon Conservation Action Plan, BirdsCaribbean
+- Organised the India Ecoacoustics Network stakeholder meeting (2 keynotes and a breakout session)
+- Panellist, Sonic Sunset, Museum of the Moving Image, New York
+- Seminars and webinars: Bard College; IISER Bhopal; Young Birders Event, Cornell Lab of Ornithology
+- Talk, Forest Ecosystem Monitoring Cooperative Conference, Burlington, Vermont
+
+**2024**
+
+- [Webinar on monitoring restoration with sound](https://www.youtube.com/watch?v=abmBA6n3_r4), Ecological Restoration Alliance – India
+- Presented to the Chairman's Council and Advisory Council, Cornell Lab of Ornithology
+- Ornithology seminar, Cornell University
+- Talk on colonial-era landscape change and grassland bird declines, American Ornithological Society, Colorado
+- Talk on soundscapes in coffee farms, Black Baza Coffee Co., Bengaluru
+
+**2023**
+
+- Organised a [symposium on conservation bioacoustics](https://www.atbc2023.org/symposia/conservation-acoustics) (8 talks) and gave two talks, Association for Tropical Biology and Conservation, Coimbatore
+- Organised a [symposium on studying birds with passive acoustic monitoring](https://www.birdmonitoring.in/schedule/#) (9 talks and a keynote), Bird Monitoring in India
+- Panellist, National Geographic Society workshop on grant writing and fundraising, Coimbatore
+
+**2018–2022**
+
+- Seminars and guest lectures: Cornell University; National Centre for Biological Sciences; IISER Tirupati; University of Florida; Kalinga Centre for Rainforest Ecology; Ears to the Ground; Keystone Foundation; Indian Institute of Science; Columbia University
+- [Invited seminar on forest soundscapes of the Western Ghats](https://www.youtube.com/watch?v=-lxXAtGQ6Ok), International Centre for Theoretical Sciences (2021)
+- [Lunchtime lecture](https://www.youtube.com/watch?v=wv_DSYh2O2o), Linnean Society of London (2020)
+- Led a workshop on [spatial analysis in R](https://github.com/vjjan91/SpatialAnalysisinR), US-IALE, Chicago (2018)
+
+**Earlier**
+
+- [Best Talk for Best Use of Quantitative Methods in Conservation Research](https://www.youtube.com/watch?v=G9OlKMISv_A), Student Conference on Conservation Science, New York (2017)
+
+## In the media
+
+:::: {.cards}
+
+::: {.card}
+#### Radio and podcasts
+- [Wild Frequencies: Us and Them](https://india.mongabay.com/podcast/2024/08/podcast-wild-frequencies-humans-and-wildlife-adaptation/), *Mongabay India* (2024)
+- [NPR](https://www.npr.org/2025/06/20/nx-s1-5436078/why-birds-sing-dawn-chorus-research-study) (2025): why birds sing at dawn
+- Restoration monitoring with acoustics, *Think Wildlife Foundation* (2025)
+- Hiding in the Noise, *Rising with the Tide* (2023)
+- BBC Global News podcast (2021): Himalayan birds and the cold
+:::
+
+::: {.card}
+#### News and features
+- [Indian Express](https://indianexpress.com/article/cities/mumbai/global-ai-models-struggle-with-indian-wildlife-sounds-59-volunteers-built-a-fix-10825484/) (2026): India's crowd-sourced wildlife sound dataset
+- *The Hindu* (2025): monitoring lesser-known species with sound
+- *Carbon Brief* (2025): what sounds tell us about the environment
+- [Cornell Chronicle](https://news.cornell.edu/stories/2025/06/study-reveals-why-early-bird-sings-early) (2025): why birds sing at dawn
+- *Mongabay India* and *The Hindu* (2025): grassland bird declines in the Nilgiris
+- [Nature India](https://www.nature.com/articles/d44151-024-00096-6) (2024): AI in bioacoustics
+- [Nature India](https://www.nature.com/articles/d44151-023-00081-5) (2023): using sound to measure restoration
+:::
+
+::: {.card}
+#### Earlier coverage
+- [Shaastra](https://shaastramag.iitm.ac.in/special-feature/tech-gone-wild) (2022) and [Hindustan Times](https://www.hindustantimes.com/lifestyle/art-culture/saving-every-tweet-meet-the-researchers-using-bird-calls-and-ai-to-study-biodiversity-101634283069252.html) (2021): Project Dhvani
+- [BBC News](https://www.bbc.com/news/science-environment-56072590) (2021): how Himalayan birds adapt to the cold
+- [Mongabay](https://news.mongabay.com/2017/04/overestimated-range-maps-used-for-endemic-birds-in-indias-western-ghats-lead-to-underestimated-threats-study-finds/) and [The Hindu](https://www.thehindu.com/sci-tech/energy-and-environment/a-shrinking-home-for-endemic-birds/article18230258.ece) (2017): underestimated threats to Western Ghats birds
+:::
+
+::::
+
+**Exhibits and books:** featured in *Birder's Atlas of the World* (National Geographic, 2025) and the sound exhibit *Echoes of the Rainforest* (Pioneer Works, New York, 2024).

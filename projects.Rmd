@@ -1,0 +1,208 @@
+---
+title: "Projects"
+description: |
+  Selected programmes I have led or delivered, and the technical work behind them.
+site: distill::distill_website
+output:
+  distill::distill_article:
+    toc: false
+    toc_float: false
+---
+
+```{r, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+
+# Shows an image only if the file exists, so the site still builds
+# while an image is missing from figs/
+show_img <- function(path) {
+  if (file.exists(path)) knitr::include_graphics(path)
+}
+```
+
+```{css}
+d-title {
+  display: none;
+}
+.figure {
+  margin-top: 0em;
+  margin-bottom: 0em;
+}
+/* Space between the navbar and the first heading */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
+  }
+}
+```
+
+```{=html}
+<script>
+  // Always open the page at the top, not at the last scroll position
+  if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
+  window.addEventListener('load', function () {
+    if (!window.location.hash) { window.scrollTo(0, 0); }
+  });
+</script>
+```
+
+## Programmes I have led and delivered
+
+::: {.project}
+### Restoration monitoring in the Western Ghats
+
+```{r, out.extra='class="project-img"', fig.cap = "Bird communities in naturally regenerating, actively restored and benchmark forests in the Anamalai hills. Illustration: Chayant Gonsalves."}
+knitr::include_graphics("figs/restoration-illustration.jpg")
+```
+
+[**Lead** · Nature Conservation Foundation, plantation companies and local communities · 2021–present]{.project-meta}
+
+- Developed a long-term monitoring programme to assess the outcomes of ecological restoration across 2 landscapes
+- Built the field protocols, quality checks and reproducible data pipeline for 25 sites and 4 partner groups; delivered 3 years of monitoring on schedule
+- Coordinated NGO staff, plantation companies, Kadar Indigenous community members and field teams
+- Now lead overall project management (including technical aspects of data management with >50,000 hours of audio)
+
+[Paper in *Biological Conservation*](files/2023-ramesh et al-biolcons.pdf) · [Code](https://github.com/vjjan91/acoustics-Restoration) · [Nature India coverage](https://www.nature.com/articles/d44151-023-00081-5)
+:::
+
+::: {.project}
+### St Vincent Amazon Conservation Action Plan
+
+[![Video about the St Vincent Amazon project](https://img.youtube.com/vi/jEncSM-8zYM/hqdefault.jpg){.project-img .video-thumb}](https://www.youtube.com/watch?v=jEncSM-8zYM)
+
+[**Lead** · Government of St Vincent and the Grenadines · 2024–present]{.project-meta}
+
+- Led a 10-year conservation action plan (2026–2035) for the St Vincent Amazon, the country's national bird
+- Led a 7-month, 37-site national acoustic survey, delivered on schedule, and analysed 3,500 days of audio
+- Trained 30 government forest staff; now advising on carrying out the plan
+
+[Watch the video on YouTube](https://www.youtube.com/watch?v=jEncSM-8zYM)
+:::
+
+::: {.project}
+### India Ecoacoustics Network
+
+```{r, out.extra='class="project-img project-logo"'}
+show_img("figs/ien-logo.png")
+```
+
+[**Co-founder** · 2018–present]{.project-meta}
+
+- Grew a 3-person project into a national network of 500+ conservation practitioners, government officials, citizen scientists and researchers
+- Recruited, hired and supervised 8 research assistants and interns, from interviews to salaries
+- Led a 60-member team to build an open-access audio dataset of 518 Indian species; co-organised the international BirdCLEF 2024 machine-learning competition
+
+[India Ecoacoustics Network website](https://indiaecoacousticsnetwork.weebly.com/)
+:::
+
+::: {.project}
+### Habitat-change monitoring coalition
+
+```{r, out.extra='class="project-img"'}
+show_img("figs/habitat-change.png")
+```
+
+[**Brokered Partnerships** · 2 Indian NGOs, an Indian academic institution, the Cornell Lab and Planet]{.project-meta}
+
+- Brought together five partners to combine satellite imagery with field survey data and track habitat change across the Western Ghats
+:::
+
+::: {.project}
+### Train-the-trainer programme for coffee farmers
+
+```{r, out.extra='class="project-img"', fig.cap = "A soundscapes event with Black Baza Coffee Co. in Bengaluru."}
+knitr::include_graphics("figs/black-baza-event.jpg")
+```
+
+[**Designer and trainer** · Black Baza Coffee Co. · 2025–present]{.project-meta}
+
+- Designed a train-the-trainer programme on biodiversity monitoring in agroforests
+- Trained 4 lead farmers, each supporting 10 smallholder farmers across 4 landscapes (40 farmers)
+:::
+
+## Data science and technical work
+
+::: {.project}
+### AI for global bird-sound datasets
+
+```{r, results='asis'}
+# BirdNET image with the Imperial logo beside it (the logo appears once
+# figs/imperial-logo.png is added)
+logos <- c("figs/birdnet.png", "figs/imperial-logo.png")
+logos <- logos[file.exists(logos)]
+cat('<div class="logo-row">',
+    paste0('<img src="', logos, '" alt="">', collapse = ""),
+    '</div>')
+```
+
+[**Schmidt AI in Science Fellow** · Imperial College London · 2026–present]{.project-meta}
+
+- Applying deep learning to build species-specific classifiers and analyse global audio datasets covering more than 1,500 species
+- Built on years of annotated Western Ghats audio, developed with BirdNET, Google and IISER Tirupati collaborators, including the [BirdCLEF 2024 Kaggle competition](https://www.kaggle.com/competitions/birdclef-2024/)
+:::
+
+::: {.project}
+### A century of landscape change in the Nilgiris
+
+```{r, out.extra='class="project-img"', fig.cap = "An 1848 land-cover map of the Nilgiri hills, from a survey by Captain John Ouchterlony. Sources: Tamil Nadu State Archive and the British Library."}
+knitr::include_graphics("figs/nilgiris-historical-map.jpg")
+```
+
+[**Lead analyst** · Historical resurvey]{.project-meta}
+
+- Combined historical maps, museum specimens, archival letters and a modern resurvey with land-cover change analysis to show grassland bird declines linked to colonial-era landscape change
+
+[Paper in *Global Change Biology*](files/2025-ramesh et al-gcb.pdf) · [Code](https://github.com/vjjan91/nilgiris-resurvey-project)
+:::
+
+::: {.project}
+### Citizen science and bird occupancy
+
+```{r, out.extra='class="project-img"', fig.cap = "eBird sampling effort in the Nilgiri and Anamalai hills, 2013–2021 (Ramesh et al. 2022)."}
+knitr::include_graphics("figs/ebird-checklists.jpg")
+```
+
+[**Lead analyst**]{.project-meta}
+
+- Used eBird data and occupancy models to separate the effects of climate and land cover on birds across the Western Ghats; temperature seasonality emerged as a key driver for forest and generalist species
+
+[Paper in *Ecography*](files/2022-ramesh et al-ecography.pdf) · [Code](https://github.com/vjjan91/eBirdOccupancy)
+:::
+
+::: {.project}
+### Why birds sing at dawn
+
+```{r, out.extra='class="project-img"'}
+show_img("figs/dawn-chorus.png")
+```
+
+[**Co-Lead analyst**]{.project-meta}
+
+- Tested competing hypotheses for dawn-biased vocal activity across a tropical bird community using large acoustic datasets
+
+[Paper in *Philosophical Transactions of the Royal Society*](files/2025-ramesh et al-roySoc.pdf) · [Code](https://github.com/vjjan91/diurnal-Acoustics) · [NPR coverage](https://www.npr.org/2025/06/20/nx-s1-5436078/why-birds-sing-dawn-chorus-research-study)
+:::
+
+::: {.project}
+### Open-source tools
+- [pyResearchInsights](https://github.com/SarthakJShetty/pyResearchInsights): a Python package for scientific text analysis, co-developed with a student I mentored
+- [Analysing India's environmental governance](https://github.com/vjjan91/Environmental-Clearances): data analysis of environmental clearances
+- [Spatial analysis in R](https://github.com/vjjan91/SpatialAnalysisinR): workshop materials
+- [Reproducible Scientific Practices using GitHub](https://github.com/vjjan91/reproducibility-in-science): workshop materials
+:::
+
+## Partners, funders and mentoring
+
+I work closely with non-profits, government agencies, academic institutions and social enterprises, including the [Nature Conservation Foundation](https://www.ncf-india.org/), [Keystone Foundation](https://keystone-foundation.org/) and [Black Baza Coffee Co.](https://store.blackbazacoffee.com/).
+
+```{r}
+knitr::include_graphics("figs/collaborators.png")
+```
+
+```{r}
+knitr::include_graphics("figs/funding.png")
+```
+
+**Mentoring and team building.** I have supervised more than 13 early-career researchers and hired and managed research assistants and interns, including Faizee Ali Khan, Swathi C S, Pavithra Sundar, Vandana Kannan, Meghana Srivathsa, Akshay V Anand and Amrutha Rajan.
