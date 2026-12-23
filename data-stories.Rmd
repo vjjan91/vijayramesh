@@ -28,7 +28,7 @@ body d-article .story-img {
   width: 100%;
   height: auto;
   border-radius: 6px;
-  margin: 0.4rem 0 0.8rem;
+  margin: 1.4rem 0 1.2rem;
 }
 ```
 
@@ -43,7 +43,7 @@ I enjoy telling interactive stories with data, using novel visualisation tools. 
 
 [![A path seen from above, with a dot for each bird counted along it, including a flock of sand martins](figs/data-story-breeding-bird-survey.jpg){.story-img}](data-stories/breeding-bird-survey/index.html)
 
-Every spring, volunteers across the UK set out to count birds. Walk two kilometres of Lincolnshire with one of them, in 1994 and again in 2024.
+Every year, volunteers across the UK set out to count birds. Walk two kilometres of Lincolnshire with one of them, in 1994 and again in 2024.
 
 [Data from the BTO/JNCC/RSPB Breeding Bird Survey · December 2026]{.project-meta}
 
