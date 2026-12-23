@@ -32,7 +32,7 @@ body d-article .story-img {
 }
 ```
 
-I enjoy telling interactive stories with data, using novel visualisation tools. A few select data stories are showcased below. Please get in touch if you would like suggestions on visualising your own datasets. 
+I enjoy telling interactive stories with data, using novel visualisation tools. Explore them below and please [get in touch](mailto:vjjan91@gmail.com) if you would like suggestions on visualising your own datasets. 
 
 <!-- To add another story, copy everything from the first ::: line to the last ::: line,
      paste it above, and change the link, picture and words. -->
