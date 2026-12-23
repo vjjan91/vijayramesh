@@ -1,0 +1,51 @@
+---
+title: "Data stories"
+description: |
+  Interactive stories about birds and the natural world, made from open data.
+site: distill::distill_website
+output:
+  distill::distill_article:
+    toc: false
+    toc_float: false
+---
+
+```{css, echo=FALSE}
+d-title {
+  display: none;
+}
+/* Space between the navbar and the first heading */
+body d-article {
+  padding-top: 6.5rem !important;
+}
+@media (max-width: 640px) {
+  body d-article {
+    padding-top: 5rem !important;
+  }
+}
+/* The picture for each story */
+body d-article .story-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 0.4rem 0 0.8rem;
+}
+```
+
+I enjoy telling interactive stories with data, using novel visualisation tools. A few select data stories are showcased below. Please get in touch if you would like suggestions on visualising your own datasets. 
+
+<!-- To add another story, copy everything from the first ::: line to the last ::: line,
+     paste it above, and change the link, picture and words. -->
+
+::: {.project}
+### [What does a Breeding Bird Survey look like?](data-stories/breeding-bird-survey/index.html)  
+
+
+[![A path seen from above, with a dot for each bird counted along it, including a flock of sand martins](figs/data-story-breeding-bird-survey.jpg){.story-img}](data-stories/breeding-bird-survey/index.html)
+
+Every spring, volunteers across the UK set out to count birds. Walk two kilometres of Lincolnshire with one of them, in 1994 and again in 2024.
+
+[Data from the BTO/JNCC/RSPB Breeding Bird Survey · December 2026]{.project-meta}
+
+[Walk with them](data-stories/breeding-bird-survey/index.html)
+:::
