@@ -38,12 +38,12 @@ I enjoy telling interactive stories with data, using novel visualisation tools. 
      paste it above, and change the link, picture and words. -->
 
 ::: {.project}
-### [What does a Breeding Bird Survey look like?](data-stories/breeding-bird-survey/index.html)  
+### [What does a volunteer-led bird survey look like?](data-stories/breeding-bird-survey/index.html)  
 
 
 [![A path seen from above, with a dot for each bird counted along it, including a flock of sand martins](figs/data-story-breeding-bird-survey.jpg){.story-img}](data-stories/breeding-bird-survey/index.html)
 
-Every year, volunteers across the UK set out to count birds. Walk two kilometres of Lincolnshire with one of them, in 1994 and again in 2024.
+As a scientist, I have always been asked the question: how do you carry out a bird survey? One of the best examples of a long-term survey that is volunteer led is the Breeding Bird Survey in the UK. Every year, volunteers across the UK set out to count birds. Inspired by New York Times graphics, I created a visualisation that allows you to walk two kilometres of Lincolnshire with one such volunteer. Join them across time periods to learn how bird counts have changed and how a volunteer-led effort can provide nuanced information on bird populations. 
 
 [Data from the BTO/JNCC/RSPB Breeding Bird Survey · December 2026]{.project-meta}
 
